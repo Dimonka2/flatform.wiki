@@ -1,4 +1,5 @@
 Install package:
+
 `composer require dimonka2/flatform`
 
 Publish provider:
